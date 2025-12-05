@@ -1,6 +1,37 @@
 # Predicting Airplane Delays
 Previsão de Atrasos de Aeronaves
 
+O notebook contém:
+
+1. Carregar os dados
+- Fazer upload direto de arquivos .zip ou .csv no Colab (via files.upload()), ou carregar a partir do Google Drive.
+- Ler os dados em um DataFrame pandas.
+
+2. Exibir informações-chave
+- Dimensão (.shape).
+- Amostra (.head()).
+- Tipos de variáveis (.info()).
+
+3. Classificar colunas em numéricas × categóricas
+- Identificar e separar as colunas por tipo.
+- Apurar valores ausentes com .isnull().sum().
+
+4. Gerar estatísticas descritivas
+- Média, mediana, desvio-padrão, amplitude, etc.
+- Usar .describe() e cálculos complementares quando necessário.
+
+5. Inspecionar a variável-alvo (atraso)
+- Distribuição geral.
+- Proporção de atrasos > 15 min.
+- Identificação de outliers.
+
+6. Produzir no mínimo 2 visualizações
+- Exemplo: histograma/KDE de atrasos.
+- Exemplo: heatmap de correlações.
+
+7. Registrar insights em células Markdown
+- Destacar anomalias, colunas irrelevantes ou inconsistentes.
+- Apontar hipóteses para tratamento futuro.
 
 | Etapa | Ações mínimas requeridas | Funções/Ferramentas-chave | 
 |------ | ------| ------|
